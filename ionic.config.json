@@ -1,0 +1,7 @@
+{
+  "name": "social-senai1",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
